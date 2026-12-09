@@ -1,20 +1,20 @@
 {
-  "name": "tokenspeed_mla",
-  "package": "tokenspeed-mla",
-  "version": "1.0.0",
-  "title": "مكتبة tokenspeed_mla — مكتبة tokenspeed_mla للغة APL للغة APL",
-  "description": "مكتبة tokenspeed_mla للغة APL. كلمات عربية للغة APL تلف حزمة tokenspeed_mla.",
-  "entry": "tokenspeed_mla_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tokenspeed-mla"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tokenspeed_mla"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tokenspeed_mla"
+ "name": "tokenspeed_mla",
+ "package": "tokenspeed-mla",
+ "version": "1.0.0",
+ "title": "مكتبة tokenspeed_mla للغة APL",
+ "description": "مكتبة tokenspeed_mla للغة APL. كلمات عربية للغة APL تلف حزمة tokenspeed_mla.",
+ "entry": "tokenspeed_mla_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tokenspeed-mla"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tokenspeed_mla"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tokenspeed_mla"
 }
